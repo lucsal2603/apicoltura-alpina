@@ -1,0 +1,5 @@
+*.zip
+__pycache__/
+assets/guida-ape.webp
+assets/guida-libellula.webp
+assets/guida-girini.webp

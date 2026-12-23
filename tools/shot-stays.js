@@ -1,0 +1,6 @@
+// schermate della sezione: node shot-stays.js <cartella>
+const{chromium}=require('playwright'),path=require('path');(async()=>{const o=process.argv[2],b=await chromium.launch();const U='file://'+path.join(__dirname,'../index.html');
+const go=async(n,w,h,night,full,scr=[])=>{const p=await b.newPage({viewport:{width:w,height:h}});p.on('pageerror',e=>console.log(n,'ERR',e.message));p.on('requestfailed',r=>r.url().startsWith('file')&&console.log(n,'MANCA',r.url()));await p.addInitScript(s=>{localStorage.setItem('regina-scene',s)},night?'night':'day');await p.goto(U,{waitUntil:'domcontentloaded'});await p.waitForTimeout(1200);
+ const m=await p.evaluate(()=>({sw:document.documentElement.scrollWidth,cw:document.documentElement.clientWidth,h:document.documentElement.scrollHeight}));console.log(n,JSON.stringify(m));
+ if(full)await p.screenshot({path:`${o}/s_${n}.png`,fullPage:true});let i=0;for(const y of scr){await p.evaluate(y=>scrollTo({top:y,behavior:'instant'}),y);await p.waitForTimeout(1300);await p.screenshot({path:`${o}/s_${n}${i++}.png`})}await p.close()};
+await Promise.all([go('m',390,844,0,1,[700,9999]),go('mn',360,740,1,1),go('t',768,1024,0,1),go('w',1920,1080,0,1),go('l',1024,768,1,1)]);await b.close()})()

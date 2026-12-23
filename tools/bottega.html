@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="it" data-scene="day">
+<head>
+<meta charset="utf-8">
+<title>La bottega di Apicoltura Alpina</title>
+<meta name="claude:search" content="Shop page of Apicoltura Alpina, a mountain beekeeper in the Ossola Valley: six honey jars on painted wooden shelves, queen bees and nucleus colonies with a breed choice and prices. Fill the cart, then send the order as a ready email or copy its text. No online payment. Painted storybook style, day and night, Italian and English.">
+<meta name="description" content="Sei mieli di montagna, api regine e nuclei dall'alta Valle Ossola. Scegli, prepara l'ordine e invialo per mail.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F3E6C8">
+<link rel="icon" href="assets/badge.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="bottega.css">
+<script>try{if(localStorage.getItem('regina-scene')==='night')document.documentElement.dataset.scene='night';if(sessionStorage.getItem('regina-porte'))document.documentElement.classList.add('porte')}catch(_){}</script>
+</head>
+<body class="negozio">
+{{STRAPPI}}
+<main>
+<section class="vt" id="miele" aria-labelledby="bt">
+  <div class="bg day"></div><div class="bg night"></div>
+  <div class="cime" aria-hidden="true"><img class="day" src="assets/monti.webp" alt="" draggable="false"><img class="night" src="assets/monti-n.webp" alt="" draggable="false"></div>
+  <div class="fringe" aria-hidden="true"><img class="fb" src="assets/fringe-b.webp" alt="" draggable="false"><img class="ff" src="assets/fringe-f.webp" alt="" draggable="false"></div>
+  <header><h1 id="bt" data-t="h1">La bottega</h1><p data-t="sub">Sei mieli di montagna, estratti a mano e senza calore.</p></header>
+  <div class="scaf"></div>
+  <span class="cb" aria-hidden="true"></span>
+  <div class="glow" aria-hidden="true"></div>
+</section>
+
+<section class="rg2" id="regine" aria-labelledby="rt">
+  <svg class="orlo" viewBox="0 0 800 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H800V21C762 28 735 14 700 18 664 22 640 10 604 14 566 19 540 27 500 21 462 15 436 11 400 17 362 23 340 26 300 20 262 14 236 10 200 16 164 22 138 25 100 19 64 14 34 18 0 23Z"/></svg>
+  <header><h2 id="rt" data-t="rT">Regine e nuclei</h2><p data-t="rS">Da maggio a settembre, solo su prenotazione.</p></header>
+  <div class="alv"></div>
+  <svg class="orlo giu" viewBox="0 0 800 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H800V21C762 28 735 14 700 18 664 22 640 10 604 14 566 19 540 27 500 21 462 15 436 11 400 17 362 23 340 26 300 20 262 14 236 10 200 16 164 22 138 25 100 19 64 14 34 18 0 23Z"/></svg>
+  <div class="glow" aria-hidden="true"></div>
+</section>
+
+<section class="come" id="come" aria-labelledby="ct">
+  <div class="bg day"></div><div class="bg night"></div>
+  <div class="bank" aria-hidden="true"><img src="assets/riva.webp" alt="" draggable="false"></div>
+  <div class="cm">
+    <div class="view"><div class="inq"><img class="day" src="assets/bottega.webp" alt="" loading="lazy" draggable="false"><div class="night"><img src="assets/bottega-n.webp" alt="" loading="lazy" draggable="false"><p class="sign s" aria-hidden="true"><img src="assets/cartello.webp" alt="" loading="lazy"><span data-t="shN"></span></p></div></div></div>
+    <div class="tx"><h2 id="ct" data-t="cT">Come ordinare</h2><ol></ol></div>
+  </div>
+</section>
+</main>
+{{FOOT}}
+<!--NAV--><nav data-ta="fnav" aria-label="Fondo pagina">
+    <div><h2 data-t="fA">La bottega</h2><a href="#miele" data-t="fA0"></a><a href="#regine" data-t="fA1"></a><a href="#come" data-t="fA2"></a></div>
+    <div><h2 data-t="fB">Il bosco</h2><a href="index.html" data-t="fB0"></a><a href="index.html#arnie" data-t="fB1"></a><button class="alba"></button></div>
+    <div><h2 data-t="fC">Contatti</h2><a href="mailto:info@apicolturalpina.it" data-t="fC0"></a><a href="tel:+393280046186" data-t="fC1"></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Mozzio%20di%20Crodo" target="_blank" rel="noopener" data-t="fC2"></a></div>
+  </nav><!--/NAV-->
+
+<a class="back" href="index.html#bottega"><svg viewBox="0 0 24 24"><path d="M21 12H4M10.500 5.500 4 12l6.500 6.500"/></svg><span data-t="home">Torna al bosco</span></a>
+{{UI}}
+<dialog class="ord" aria-labelledby="ot">{{EG}}
+  <div class="oi"><header><h2 id="ot" data-t="oT">Il tuo ordine</h2><button class="nx" data-ta="close" aria-label="Chiudi"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button></header>
+  <div class="vuoto"><img src="assets/passo.webp" alt=""><p data-t="oV"></p><button class="ag" data-t="oVb"></button></div>
+  <form novalidate><ul class="righe"></ul>
+    <div class="tot"></div>
+    <fieldset class="cons"><legend data-t="oC"></legend><label><input type="radio" name="consegna" id="o-spedizione" value="spedizione" checked><span data-t="oC1"></span></label><label><input type="radio" name="consegna" id="o-ritiro" value="ritiro"><span data-t="oC2"></span></label></fieldset>
+    <p class="avv"></p>
+    <label class="cp mese"><span data-t="oM"></span><select name="mese" id="o-mese"></select></label>
+    <label class="cp"><span data-t="oN"></span><input name="nome" id="o-nome" autocomplete="name" required></label>
+    <label class="cp"><span data-t="oP"></span><input name="tel" id="o-tel" type="tel" autocomplete="tel" required></label>
+    <label class="cp ind"><span data-t="oA"></span><textarea name="ind" id="o-ind" rows="2" autocomplete="street-address" required></textarea></label>
+    <label class="cp"><span data-t="oO"></span><textarea name="note" id="o-note" rows="2"></textarea></label>
+    <p class="err" role="alert"></p>
+    <button class="cta in inv" type="submit"><i class="b o"></i><i class="b u"></i><span><span data-t="oI">Prepara la mail</span><svg viewBox="0 0 24 24"><path d="M3 12h17M13.500 5.500 20 12l-6.500 6.500"/></svg></span></button>
+    <button class="cop" type="button" data-t="oK">Copia il testo dell’ordine</button>
+    <p class="fine" data-t="oF"></p>
+  </form></div>
+</dialog>
+<div class="doors" aria-hidden="true" hidden><i class="dl"></i><i class="dr"></i><p class="sign"><img src="assets/cartello.webp" alt=""><span data-t="shD">Bottega aperta</span></p></div>
+<p class="toast" role="status"></p>
+<script src="prodotti.js"></script>
+<script src="audio.js"></script>
+<script src="bottega.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
